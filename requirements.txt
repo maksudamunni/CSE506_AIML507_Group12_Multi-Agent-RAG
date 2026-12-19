@@ -1,0 +1,15 @@
+# Core (needed for everything, including the offline mock/BM25 smoke test)
+numpy
+pyyaml
+requests
+# Dense retrieval (E5-base-v2)
+sentence-transformers>=2.7
+# Local open-source LLM backend ("hf")
+torch
+transformers>=4.51
+accelerate
+# Optional: download HotpotQA / 2Wiki from the Hugging Face Hub, and plots
+datasets
+python-pptx
+pypdf
+matplotlib

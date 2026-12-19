@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trio-rag"
+version = "0.1.0"
+description = "Prompt-based, TRIO-inspired multi-agent RAG with a single-agent baseline and evaluation harness"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pyyaml", "requests"]
+
+[project.optional-dependencies]
+dense = ["sentence-transformers>=2.7"]
+hf = ["torch", "transformers>=4.51", "accelerate"]
+data = ["datasets"]
+plots = ["matplotlib"]
+all = ["sentence-transformers>=2.7", "torch", "transformers>=4.51", "accelerate", "datasets", "matplotlib"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

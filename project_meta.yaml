@@ -1,0 +1,16 @@
+# Single source of truth for names, contributions and the repository link used by the report and slides.
+# Set group and github_url BEFORE running `make report` / `make slides` (generation stops if they are empty).
+title: "A Prompt-Based, TRIO-Inspired Multi-Agent Retrieval-Augmented Generation System for Multi-Hop Question Answering"
+course: "AI506 Midterm Project"
+program: "MSc in Artificial Intelligence and Machine Learning"
+group: ""            # your two-digit group number from the GroupsList sheet, e.g. "05"
+short_name: "TRIOMultiAgentRAG"   # letters/digits only; used in the repository name
+github_url: ""       # https://github.com/<user>/CSE506_AIML507_Group<NN>_<ShortName>
+members:
+  - name: "Fhamida Haque Bristy"
+    id: "2026-1-96-001"
+    contribution: "agent prompts and output parsers, the multi-agent control loop and pipeline implementation, and the live demonstration"
+  - name: "Maksuda Yasmin"
+    id: "2026-1-96-026"
+    contribution: "the evaluation protocol, metric scripts and experimental analysis, and the preparation of the IEEE report, slides and repository"
+joint: "Both members jointly selected the source paper, defined the project scope and reviewed all final artefacts."
